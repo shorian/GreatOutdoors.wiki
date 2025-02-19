@@ -68,5 +68,7 @@ When an element needs padding or margin, use one of the spacer variables - they 
   --space-lg: 2.25rem;
 ```
 
+Spacers `xs`-`med` double in size with each step, while `lg` is 1.5x `med`. Add and document additional spacers if you need them, and use a similar relationship - for instance, if you want a `spacer-xl`, it should probably be `3rem`.
+
 ## Corner radius
 We're using rounded corners on most block elements. Use the `--corner-radius` variable to ensure consistency.
