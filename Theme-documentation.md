@@ -1,7 +1,7 @@
 ## Color scheme
 ![image](https://github.com/user-attachments/assets/9f5481cd-da14-4298-8b86-b5b7bdaa4400)
 
-The color palette is inspired by the geology and flora of Mt Ranier.
+The color palette is inspired by the geology and flora of Mt Rainier.
 
 ### Color roles
 - **Sandstone** is used for most backgrounds, and for most text on dark backgrounds.
