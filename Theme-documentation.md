@@ -53,7 +53,7 @@ If using the new shade for text, check contrast using the contrast matrix linked
 Add to the stylesheet in the `Shades` section, grouped with other shades of the same base color.
 
 ## Fonts
-**Headings:** [Montserrat](https://fonts.google.com/specimen/Montserrat)
+**Headings:** [Montserrat](https://fonts.google.com/specimen/Montserrat)  
 **Body text:** [Source Sans](https://fonts.google.com/specimen/Source+Sans+3)
 
 Apply fonts using the `--heading-font` or `--body-font` variables instead of referring to them directly.
