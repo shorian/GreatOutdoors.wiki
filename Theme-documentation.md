@@ -26,7 +26,7 @@ Use these variables instead of hex codes when writing styles - that makes it eas
 --color-blue
 ```
 
-### Additional shades
+#### Additional shades
 ```css
   --color-sandstone-l1: #eae3d6;
   --color-sandstone-l2: #f8f6f2;
