@@ -1,4 +1,6 @@
-- I refer constantly to this [Flexbox guide from CSS-Tricks](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+- For general reference, the [MDN Web Docs](https://developer.mozilla.org/en-US/) are comprehensive and precise. The [CSS-Tricks Almanac](https://css-tricks.com/almanac/) is sometimes better at helping you figure out what you *want* to do and why.
+  - When learning new concepts, the [MDN Tutorials](https://developer.mozilla.org/en-US/docs/Learn_web_development) are a great place to start. [The MDN guide to CSS grid](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Grids) is a good example.
+  - I refer constantly to this [Flexbox guide from CSS-Tricks](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
 ## Increase the clickable area of interactive elements
 
