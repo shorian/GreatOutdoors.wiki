@@ -59,7 +59,7 @@ Add to the stylesheet in the `Shades` section, grouped with other shades of the 
 Apply fonts using the `--heading-font` or `--body-font` variables instead of referring to them directly.
 
 ## Spacers
-When an element needs padding or margin, use one of the spacer variables - they make it easy to maintain a cohesive look. Here are their values as of v0.1.0:
+When an element needs padding or margin, use one of the space variables - they make it easy to maintain a cohesive look. Here are their values as of v0.1.0:
 
 ```css
   --space-xs: .375rem;
@@ -68,7 +68,7 @@ When an element needs padding or margin, use one of the spacer variables - they 
   --space-lg: 2.25rem;
 ```
 
-Spacers `xs`-`med` double in size with each step, while `lg` is 1.5x `med`. Add and document additional spacers if you need them, and use a similar relationship - for instance, if you want a `spacer-xl`, it should probably be `3rem`.
+Spacers `xs`-`med` double in size with each step, while `lg` is 1.5x `med`. Add and document additional spacers if you need them, and use a similar relationship - for instance, if you want a `space-xl`, it should probably be `3rem`.
 
 ## Corner radius
 We're using rounded corners on most block elements. Use the `--corner-radius` variable to ensure consistency.
