@@ -2,7 +2,7 @@
 
 The [MDN Guide to Web Components](https://developer.mozilla.org/en-US/docs/Web/API/Web_components) is a pretty good overview.
 
-## Creating a custom element with fixed contents
+## Creating a Custom Element with fixed contents
 
 ### Step 1: Create the class
 
